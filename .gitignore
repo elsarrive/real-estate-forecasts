@@ -1,0 +1,16 @@
+# datas
+data/*.csv
+
+# values
+.env
+
+# model 
+model/*.pkl
+
+#python
+*/__pycache__/
+*/__init__.py
+
+# not usefull files
+single_pred.ipynb
+if_modif.txt

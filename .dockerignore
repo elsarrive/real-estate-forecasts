@@ -1,0 +1,20 @@
+# datas
+data/*.csv
+
+# values
+.env
+
+# model 
+model/*.pkl
+model/__pycache__
+
+# not usefull files
+single_pred.ipynb
+if_modif.txt
+
+# git 
+.gitignore
+.git
+LICENSE
+README.md
+
